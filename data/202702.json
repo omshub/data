@@ -1,7 +1,7 @@
 {
   "term": "202702",
   "termName": "Spring 2027",
-  "lastUpdated": "2026-12-06T23:33:49.000Z",
+  "lastUpdated": "2026-12-07T04:31:57.013Z",
   "courses": {
     "CSE-6220": {
       "courseId": "CSE-6220",
@@ -152,16 +152,16 @@
           "crn": "25469",
           "sectionNumber": "O01",
           "instructor": "Gavrilovska, Ada",
-          "enrolled": 575,
+          "enrolled": 578,
           "capacity": 1300,
-          "seatsAvailable": 725,
+          "seatsAvailable": 722,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1300,
-      "totalEnrolled": 575,
-      "totalAvailable": 725,
+      "totalEnrolled": 578,
+      "totalAvailable": 722,
       "totalWaitlisted": 0
     },
     "CS-6210": {
@@ -175,16 +175,16 @@
           "crn": "24095",
           "sectionNumber": "O01",
           "instructor": "Ramachandran, Umakishore",
-          "enrolled": 331,
+          "enrolled": 332,
           "capacity": 475,
-          "seatsAvailable": 144,
+          "seatsAvailable": 143,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 475,
-      "totalEnrolled": 331,
-      "totalAvailable": 144,
+      "totalEnrolled": 332,
+      "totalAvailable": 143,
       "totalWaitlisted": 0
     },
     "CS-6211": {
@@ -247,14 +247,14 @@
           "enrolled": 1249,
           "capacity": 1250,
           "seatsAvailable": 1,
-          "waitCount": 75,
+          "waitCount": 77,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1250,
       "totalEnrolled": 1249,
       "totalAvailable": 1,
-      "totalWaitlisted": 75
+      "totalWaitlisted": 77
     },
     "CS-6260": {
       "courseId": "CS-6260",
@@ -293,14 +293,14 @@
           "enrolled": 50,
           "capacity": 50,
           "seatsAvailable": 0,
-          "waitCount": 100,
+          "waitCount": 101,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 50,
       "totalEnrolled": 50,
       "totalAvailable": 0,
-      "totalWaitlisted": 100
+      "totalWaitlisted": 101
     },
     "CS-6262": {
       "courseId": "CS-6262",
@@ -313,16 +313,16 @@
           "crn": "24732",
           "sectionNumber": "O01",
           "instructor": "Lee, Wenke",
-          "enrolled": 154,
+          "enrolled": 156,
           "capacity": 350,
-          "seatsAvailable": 196,
+          "seatsAvailable": 194,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 350,
-      "totalEnrolled": 154,
-      "totalAvailable": 196,
+      "totalEnrolled": 156,
+      "totalAvailable": 194,
       "totalWaitlisted": 0
     },
     "CS-6263": {
@@ -336,16 +336,16 @@
           "crn": "25528",
           "sectionNumber": "O01",
           "instructor": "Zonouz, Saman",
-          "enrolled": 46,
+          "enrolled": 47,
           "capacity": 225,
-          "seatsAvailable": 179,
+          "seatsAvailable": 178,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 225,
-      "totalEnrolled": 46,
-      "totalAvailable": 179,
+      "totalEnrolled": 47,
+      "totalAvailable": 178,
       "totalWaitlisted": 0
     },
     "CS-6265": {
@@ -428,16 +428,16 @@
           "crn": "25470",
           "sectionNumber": "O01",
           "instructor": "Pande, Santosh",
-          "enrolled": 31,
+          "enrolled": 30,
           "capacity": 150,
-          "seatsAvailable": 119,
+          "seatsAvailable": 120,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 150,
-      "totalEnrolled": 31,
-      "totalAvailable": 119,
+      "totalEnrolled": 30,
+      "totalAvailable": 120,
       "totalWaitlisted": 0
     },
     "CS-6300": {
@@ -454,14 +454,14 @@
           "enrolled": 1100,
           "capacity": 1100,
           "seatsAvailable": 0,
-          "waitCount": 998,
+          "waitCount": 999,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1100,
       "totalEnrolled": 1100,
       "totalAvailable": 0,
-      "totalWaitlisted": 998
+      "totalWaitlisted": 999
     },
     "CS-6310": {
       "courseId": "CS-6310",
@@ -474,16 +474,16 @@
           "crn": "24100",
           "sectionNumber": "O01",
           "instructor": "Moss, Mark",
-          "enrolled": 171,
+          "enrolled": 172,
           "capacity": 650,
-          "seatsAvailable": 479,
+          "seatsAvailable": 478,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 650,
-      "totalEnrolled": 171,
-      "totalAvailable": 479,
+      "totalEnrolled": 172,
+      "totalAvailable": 478,
       "totalWaitlisted": 0
     },
     "CS-6340": {
@@ -497,16 +497,16 @@
           "crn": "24728",
           "sectionNumber": "O01",
           "instructor": "Naik, Mayur",
-          "enrolled": 158,
+          "enrolled": 160,
           "capacity": 400,
-          "seatsAvailable": 242,
+          "seatsAvailable": 240,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 400,
-      "totalEnrolled": 158,
-      "totalAvailable": 242,
+      "totalEnrolled": 160,
+      "totalAvailable": 240,
       "totalWaitlisted": 0
     },
     "CS-6400": {
@@ -520,16 +520,16 @@
           "crn": "24729",
           "sectionNumber": "O01",
           "instructor": "Mark, Leo",
-          "enrolled": 197,
+          "enrolled": 198,
           "capacity": 700,
-          "seatsAvailable": 503,
+          "seatsAvailable": 502,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 700,
-      "totalEnrolled": 197,
-      "totalAvailable": 503,
+      "totalEnrolled": 198,
+      "totalAvailable": 502,
       "totalWaitlisted": 0
     },
     "CS-6422": {
@@ -543,16 +543,16 @@
           "crn": "32208",
           "sectionNumber": "O01",
           "instructor": "Arulraj, Joy James Prabhu",
-          "enrolled": 144,
+          "enrolled": 145,
           "capacity": 150,
-          "seatsAvailable": 6,
+          "seatsAvailable": 5,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 150,
-      "totalEnrolled": 144,
-      "totalAvailable": 6,
+      "totalEnrolled": 145,
+      "totalAvailable": 5,
       "totalWaitlisted": 0
     },
     "CS-6435": {
@@ -592,14 +592,14 @@
           "enrolled": 500,
           "capacity": 500,
           "seatsAvailable": 0,
-          "waitCount": 61,
+          "waitCount": 63,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 500,
       "totalEnrolled": 500,
       "totalAvailable": 0,
-      "totalWaitlisted": 61
+      "totalWaitlisted": 63
     },
     "CS-6457": {
       "courseId": "CS-6457",
@@ -638,14 +638,14 @@
           "enrolled": 200,
           "capacity": 200,
           "seatsAvailable": 0,
-          "waitCount": 9,
+          "waitCount": 10,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 200,
       "totalEnrolled": 200,
       "totalAvailable": 0,
-      "totalWaitlisted": 9
+      "totalWaitlisted": 10
     },
     "CS-6475": {
       "courseId": "CS-6475",
@@ -658,16 +658,16 @@
           "crn": "24400",
           "sectionNumber": "O01",
           "instructor": "Essa, Irfan",
-          "enrolled": 57,
+          "enrolled": 58,
           "capacity": 200,
-          "seatsAvailable": 143,
+          "seatsAvailable": 142,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 200,
-      "totalEnrolled": 57,
-      "totalAvailable": 143,
+      "totalEnrolled": 58,
+      "totalAvailable": 142,
       "totalWaitlisted": 0
     },
     "CS-6476": {
@@ -704,16 +704,16 @@
           "crn": "32207",
           "sectionNumber": "O01",
           "instructor": "Wilson, Jeff",
-          "enrolled": 212,
+          "enrolled": 213,
           "capacity": 250,
-          "seatsAvailable": 38,
+          "seatsAvailable": 37,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 250,
-      "totalEnrolled": 212,
-      "totalAvailable": 38,
+      "totalEnrolled": 213,
+      "totalAvailable": 37,
       "totalWaitlisted": 0
     },
     "CS-6515": {
@@ -730,14 +730,14 @@
           "enrolled": 300,
           "capacity": 300,
           "seatsAvailable": 0,
-          "waitCount": 998,
+          "waitCount": 999,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 300,
       "totalEnrolled": 300,
       "totalAvailable": 0,
-      "totalWaitlisted": 998
+      "totalWaitlisted": 999
     },
     "CS-6601": {
       "courseId": "CS-6601",
@@ -750,16 +750,16 @@
           "crn": "24730",
           "sectionNumber": "O01",
           "instructor": "Starner, Thad",
-          "enrolled": 858,
+          "enrolled": 857,
           "capacity": 1450,
-          "seatsAvailable": 592,
+          "seatsAvailable": 593,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1450,
-      "totalEnrolled": 858,
-      "totalAvailable": 592,
+      "totalEnrolled": 857,
+      "totalAvailable": 593,
       "totalWaitlisted": 0
     },
     "CS-6603": {
@@ -776,14 +776,14 @@
           "enrolled": 799,
           "capacity": 800,
           "seatsAvailable": 1,
-          "waitCount": 722,
+          "waitCount": 724,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 800,
       "totalEnrolled": 799,
       "totalAvailable": 1,
-      "totalWaitlisted": 722
+      "totalWaitlisted": 724
     },
     "CS-6675": {
       "courseId": "CS-6675",
@@ -842,16 +842,16 @@
           "crn": "24849",
           "sectionNumber": "O01",
           "instructor": "Joyner, David",
-          "enrolled": 505,
+          "enrolled": 507,
           "capacity": 1350,
-          "seatsAvailable": 845,
+          "seatsAvailable": 843,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1350,
-      "totalEnrolled": 505,
-      "totalAvailable": 845,
+      "totalEnrolled": 507,
+      "totalAvailable": 843,
       "totalWaitlisted": 0
     },
     "CS-6795": {
@@ -865,17 +865,17 @@
           "crn": "28964",
           "sectionNumber": "O01",
           "instructor": "McGreggor, Brian",
-          "enrolled": 849,
+          "enrolled": 850,
           "capacity": 850,
-          "seatsAvailable": 1,
-          "waitCount": 123,
+          "seatsAvailable": 0,
+          "waitCount": 125,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 850,
-      "totalEnrolled": 849,
-      "totalAvailable": 1,
-      "totalWaitlisted": 123
+      "totalEnrolled": 850,
+      "totalAvailable": 0,
+      "totalWaitlisted": 125
     },
     "CS-6999": {
       "courseId": "CS-6999",
@@ -970,14 +970,14 @@
           "enrolled": 249,
           "capacity": 250,
           "seatsAvailable": 1,
-          "waitCount": 3,
+          "waitCount": 2,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 250,
       "totalEnrolled": 249,
       "totalAvailable": 1,
-      "totalWaitlisted": 3
+      "totalWaitlisted": 2
     },
     "CS-7295": {
       "courseId": "CS-7295",
@@ -993,14 +993,14 @@
           "enrolled": 350,
           "capacity": 350,
           "seatsAvailable": 0,
-          "waitCount": 94,
+          "waitCount": 96,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 350,
       "totalEnrolled": 350,
       "totalAvailable": 0,
-      "totalWaitlisted": 94
+      "totalWaitlisted": 96
     },
     "CS-7400": {
       "courseId": "CS-7400",
@@ -1013,16 +1013,16 @@
           "crn": "32210",
           "sectionNumber": "O01",
           "instructor": "Qureshi, Moinuddin",
-          "enrolled": 119,
+          "enrolled": 120,
           "capacity": 300,
-          "seatsAvailable": 181,
+          "seatsAvailable": 180,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 300,
-      "totalEnrolled": 119,
-      "totalAvailable": 181,
+      "totalEnrolled": 120,
+      "totalAvailable": 180,
       "totalWaitlisted": 0
     },
     "CS-7470": {
@@ -1085,14 +1085,14 @@
           "enrolled": 800,
           "capacity": 800,
           "seatsAvailable": 0,
-          "waitCount": 168,
+          "waitCount": 169,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 800,
       "totalEnrolled": 800,
       "totalAvailable": 0,
-      "totalWaitlisted": 168
+      "totalWaitlisted": 169
     },
     "CS-7637": {
       "courseId": "CS-7637",
@@ -1128,16 +1128,16 @@
           "crn": "26139",
           "sectionNumber": "O01",
           "instructor": "Summet, Jay",
-          "enrolled": 386,
+          "enrolled": 387,
           "capacity": 900,
-          "seatsAvailable": 514,
+          "seatsAvailable": 513,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 900,
-      "totalEnrolled": 386,
-      "totalAvailable": 514,
+      "totalEnrolled": 387,
+      "totalAvailable": 513,
       "totalWaitlisted": 0
     },
     "CS-7639": {
@@ -1174,16 +1174,16 @@
           "crn": "24098",
           "sectionNumber": "O01",
           "instructor": "Roozbahani, Max",
-          "enrolled": 1239,
+          "enrolled": 1241,
           "capacity": 1450,
-          "seatsAvailable": 211,
+          "seatsAvailable": 209,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1450,
-      "totalEnrolled": 1239,
-      "totalAvailable": 211,
+      "totalEnrolled": 1241,
+      "totalAvailable": 209,
       "totalWaitlisted": 0
     },
     "CS-7642": {
@@ -1220,16 +1220,16 @@
           "crn": "27466",
           "sectionNumber": "O01",
           "instructor": "Kira, Zsolt",
-          "enrolled": 701,
+          "enrolled": 706,
           "capacity": 850,
-          "seatsAvailable": 149,
+          "seatsAvailable": 144,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 850,
-      "totalEnrolled": 701,
-      "totalAvailable": 149,
+      "totalEnrolled": 706,
+      "totalAvailable": 144,
       "totalWaitlisted": 0
     },
     "CS-7646": {
@@ -1243,16 +1243,16 @@
           "crn": "24830",
           "sectionNumber": "O01",
           "instructor": "Joyner, David",
-          "enrolled": 479,
+          "enrolled": 480,
           "capacity": 1750,
-          "seatsAvailable": 1271,
+          "seatsAvailable": 1270,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1750,
-      "totalEnrolled": 479,
-      "totalAvailable": 1271,
+      "totalEnrolled": 480,
+      "totalAvailable": 1270,
       "totalWaitlisted": 0
     },
     "CS-7650": {
@@ -1269,14 +1269,14 @@
           "enrolled": 1049,
           "capacity": 1050,
           "seatsAvailable": 1,
-          "waitCount": 535,
+          "waitCount": 537,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1050,
       "totalEnrolled": 1049,
       "totalAvailable": 1,
-      "totalWaitlisted": 535
+      "totalWaitlisted": 537
     },
     "CS-7711": {
       "courseId": "CS-7711",
@@ -1338,14 +1338,14 @@
           "enrolled": 150,
           "capacity": 150,
           "seatsAvailable": 0,
-          "waitCount": 271,
+          "waitCount": 273,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 150,
       "totalEnrolled": 150,
       "totalAvailable": 0,
-      "totalWaitlisted": 271
+      "totalWaitlisted": 273
     },
     "CS-8803-O17": {
       "courseId": "CS-8803-O17",
@@ -1384,14 +1384,14 @@
           "enrolled": 50,
           "capacity": 50,
           "seatsAvailable": 0,
-          "waitCount": 9,
+          "waitCount": 10,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 50,
       "totalEnrolled": 50,
       "totalAvailable": 0,
-      "totalWaitlisted": 9
+      "totalWaitlisted": 10
     },
     "CS-8803-O24": {
       "courseId": "CS-8803-O24",
@@ -1407,14 +1407,14 @@
           "enrolled": 100,
           "capacity": 100,
           "seatsAvailable": 0,
-          "waitCount": 26,
+          "waitCount": 27,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 100,
       "totalEnrolled": 100,
       "totalAvailable": 0,
-      "totalWaitlisted": 26
+      "totalWaitlisted": 27
     },
     "CS-8803-O25": {
       "courseId": "CS-8803-O25",
@@ -1753,16 +1753,16 @@
           "crn": "26326",
           "sectionNumber": "O01",
           "instructor": "Joseph, Roshan",
-          "enrolled": 156,
+          "enrolled": 157,
           "capacity": 200,
-          "seatsAvailable": 44,
+          "seatsAvailable": 43,
           "waitCount": 0,
           "waitCapacity": 55
         }
       ],
       "totalSeats": 200,
-      "totalEnrolled": 156,
-      "totalAvailable": 44,
+      "totalEnrolled": 157,
+      "totalAvailable": 43,
       "totalWaitlisted": 0
     },
     "ISYE-6501": {
