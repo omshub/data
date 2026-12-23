@@ -1,7 +1,7 @@
 {
   "term": "202702",
   "termName": "Spring 2027",
-  "lastUpdated": "2026-12-23T11:47:08.906Z",
+  "lastUpdated": "2026-12-23T18:35:37.126Z",
   "courses": {
     "CSE-6220": {
       "courseId": "CSE-6220",
@@ -451,16 +451,16 @@
           "crn": "24097",
           "sectionNumber": "O01",
           "instructor": "Manning, Ben",
-          "enrolled": 1235,
+          "enrolled": 1234,
           "capacity": 1250,
-          "seatsAvailable": 15,
+          "seatsAvailable": 16,
           "waitCount": 868,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1250,
-      "totalEnrolled": 1235,
-      "totalAvailable": 15,
+      "totalEnrolled": 1234,
+      "totalAvailable": 16,
       "totalWaitlisted": 868
     },
     "CS-6310": {
@@ -727,16 +727,16 @@
           "crn": "26110",
           "sectionNumber": "O01",
           "instructor": "Brito, Gerandy",
-          "enrolled": 530,
+          "enrolled": 527,
           "capacity": 550,
-          "seatsAvailable": 20,
+          "seatsAvailable": 23,
           "waitCount": 517,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 550,
-      "totalEnrolled": 530,
-      "totalAvailable": 20,
+      "totalEnrolled": 527,
+      "totalAvailable": 23,
       "totalWaitlisted": 517
     },
     "CS-6601": {
@@ -750,16 +750,16 @@
           "crn": "24730",
           "sectionNumber": "O01",
           "instructor": "Starner, Thad",
-          "enrolled": 917,
+          "enrolled": 915,
           "capacity": 1450,
-          "seatsAvailable": 533,
+          "seatsAvailable": 535,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1450,
-      "totalEnrolled": 917,
-      "totalAvailable": 533,
+      "totalEnrolled": 915,
+      "totalAvailable": 535,
       "totalWaitlisted": 0
     },
     "CS-6603": {
@@ -776,14 +776,14 @@
           "enrolled": 789,
           "capacity": 800,
           "seatsAvailable": 11,
-          "waitCount": 839,
+          "waitCount": 838,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 800,
       "totalEnrolled": 789,
       "totalAvailable": 11,
-      "totalWaitlisted": 839
+      "totalWaitlisted": 838
     },
     "CS-6675": {
       "courseId": "CS-6675",
@@ -865,16 +865,16 @@
           "crn": "28964",
           "sectionNumber": "O01",
           "instructor": "McGreggor, Brian",
-          "enrolled": 840,
+          "enrolled": 839,
           "capacity": 850,
-          "seatsAvailable": 10,
+          "seatsAvailable": 11,
           "waitCount": 177,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 850,
-      "totalEnrolled": 840,
-      "totalAvailable": 10,
+      "totalEnrolled": 839,
+      "totalAvailable": 11,
       "totalWaitlisted": 177
     },
     "CS-6999": {
@@ -1115,16 +1115,16 @@
           "crn": "24102",
           "sectionNumber": "O01",
           "instructor": "Joyner, David",
-          "enrolled": 870,
+          "enrolled": 867,
           "capacity": 1300,
-          "seatsAvailable": 430,
+          "seatsAvailable": 433,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1300,
-      "totalEnrolled": 870,
-      "totalAvailable": 430,
+      "totalEnrolled": 867,
+      "totalAvailable": 433,
       "totalWaitlisted": 0
     },
     "CS-7638": {
@@ -1276,17 +1276,17 @@
           "crn": "30914",
           "sectionNumber": "O01",
           "instructor": "Riedl, Mark",
-          "enrolled": 1035,
+          "enrolled": 1032,
           "capacity": 1050,
-          "seatsAvailable": 15,
-          "waitCount": 632,
+          "seatsAvailable": 18,
+          "waitCount": 631,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1050,
-      "totalEnrolled": 1035,
-      "totalAvailable": 15,
-      "totalWaitlisted": 632
+      "totalEnrolled": 1032,
+      "totalAvailable": 18,
+      "totalWaitlisted": 631
     },
     "CS-7711": {
       "courseId": "CS-7711",
