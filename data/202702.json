@@ -1,7 +1,7 @@
 {
   "term": "202702",
   "termName": "Spring 2027",
-  "lastUpdated": "2026-12-23T18:35:37.126Z",
+  "lastUpdated": "2026-12-23T23:40:44.053Z",
   "courses": {
     "CSE-6220": {
       "courseId": "CSE-6220",
@@ -681,16 +681,16 @@
           "crn": "24469",
           "sectionNumber": "O01",
           "instructor": "Essa, Irfan",
-          "enrolled": 294,
+          "enrolled": 293,
           "capacity": 450,
-          "seatsAvailable": 156,
+          "seatsAvailable": 157,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 450,
-      "totalEnrolled": 294,
-      "totalAvailable": 156,
+      "totalEnrolled": 293,
+      "totalAvailable": 157,
       "totalWaitlisted": 0
     },
     "CS-6491": {
@@ -727,17 +727,17 @@
           "crn": "26110",
           "sectionNumber": "O01",
           "instructor": "Brito, Gerandy",
-          "enrolled": 527,
+          "enrolled": 526,
           "capacity": 550,
-          "seatsAvailable": 23,
-          "waitCount": 517,
+          "seatsAvailable": 24,
+          "waitCount": 516,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 550,
-      "totalEnrolled": 527,
-      "totalAvailable": 23,
-      "totalWaitlisted": 517
+      "totalEnrolled": 526,
+      "totalAvailable": 24,
+      "totalWaitlisted": 516
     },
     "CS-6601": {
       "courseId": "CS-6601",
@@ -1276,16 +1276,16 @@
           "crn": "30914",
           "sectionNumber": "O01",
           "instructor": "Riedl, Mark",
-          "enrolled": 1032,
+          "enrolled": 1031,
           "capacity": 1050,
-          "seatsAvailable": 18,
+          "seatsAvailable": 19,
           "waitCount": 631,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1050,
-      "totalEnrolled": 1032,
-      "totalAvailable": 18,
+      "totalEnrolled": 1031,
+      "totalAvailable": 19,
       "totalWaitlisted": 631
     },
     "CS-7711": {
