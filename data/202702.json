@@ -1,7 +1,7 @@
 {
   "term": "202702",
   "termName": "Spring 2027",
-  "lastUpdated": "2026-12-24T12:04:45.006Z",
+  "lastUpdated": "2026-12-24T19:06:04.585Z",
   "courses": {
     "CSE-6220": {
       "courseId": "CSE-6220",
@@ -244,16 +244,16 @@
           "crn": "24096",
           "sectionNumber": "O01",
           "instructor": "Konte, Maria",
-          "enrolled": 1236,
+          "enrolled": 1235,
           "capacity": 1250,
-          "seatsAvailable": 14,
+          "seatsAvailable": 15,
           "waitCount": 135,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1250,
-      "totalEnrolled": 1236,
-      "totalAvailable": 14,
+      "totalEnrolled": 1235,
+      "totalAvailable": 15,
       "totalWaitlisted": 135
     },
     "CS-6260": {
@@ -727,16 +727,16 @@
           "crn": "26110",
           "sectionNumber": "O01",
           "instructor": "Brito, Gerandy",
-          "enrolled": 526,
+          "enrolled": 524,
           "capacity": 550,
-          "seatsAvailable": 24,
+          "seatsAvailable": 26,
           "waitCount": 516,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 550,
-      "totalEnrolled": 526,
-      "totalAvailable": 24,
+      "totalEnrolled": 524,
+      "totalAvailable": 26,
       "totalWaitlisted": 516
     },
     "CS-6601": {
@@ -1115,16 +1115,16 @@
           "crn": "24102",
           "sectionNumber": "O01",
           "instructor": "Joyner, David",
-          "enrolled": 867,
+          "enrolled": 865,
           "capacity": 1300,
-          "seatsAvailable": 433,
+          "seatsAvailable": 435,
           "waitCount": 0,
           "waitCapacity": 999
         }
       ],
       "totalSeats": 1300,
-      "totalEnrolled": 867,
-      "totalAvailable": 433,
+      "totalEnrolled": 865,
+      "totalAvailable": 435,
       "totalWaitlisted": 0
     },
     "CS-7638": {
@@ -1796,16 +1796,16 @@
           "crn": "27171",
           "sectionNumber": "O01",
           "instructor": "Sokol, Joel",
-          "enrolled": 69,
+          "enrolled": 68,
           "capacity": 200,
-          "seatsAvailable": 131,
+          "seatsAvailable": 132,
           "waitCount": 0,
           "waitCapacity": 50
         }
       ],
       "totalSeats": 200,
-      "totalEnrolled": 69,
-      "totalAvailable": 131,
+      "totalEnrolled": 68,
+      "totalAvailable": 132,
       "totalWaitlisted": 0
     },
     "ISYE-6525": {
